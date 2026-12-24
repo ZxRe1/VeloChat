@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080f1d">
+    <meta name="description" content="Kenali VeloChat, identitas baru penerus pengembangan LYNCA pada versi berikutnya. Dikembangkan oleh VELTRIX.">
+    <meta name="author" content="VELTRIX">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="VeloChat — Website Resmi">
+    <meta property="og:description" content="Kenali VeloChat, babak berikutnya dalam perjalanan pengembangan LYNCA oleh VELTRIX.">
+    <meta property="og:image" content="assets/logo.png">
+    <meta property="og:site_name" content="VeloChat">
+    <meta property="og:locale" content="id_ID">
+
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <title>VeloChat — Website Resmi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header" id="header">
+    <a href="#beranda" class="brand">
+        <img src="assets/logo.png" alt="Logo VeloChat" class="brand-logo">
+        <span>VeloChat</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Buka menu" aria-expanded="false"
+        aria-controls="navigation">
+        <span></span><span></span><span></span>
+    </button>
+
+    <nav class="navigation" id="navigation">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Perkenalkan VeloChat</a>
+        <a href="#fitur">Fitur APK</a>
+        <a href="#download">Download APK</a>
+        <a href="#riwayat">Riwayat Versi</a>
+        <a href="#instalasi">Panduan Instalasi</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero section" id="beranda">
+    <div class="hero-content">
+        <span class="eyebrow">WEBSITE RESMI VELTRIX</span>
+        <h1>Kenali <span>VeloChat</span></h1>
+        <p>Temukan informasi resmi, fitur, pembaruan, dan unduhan aplikasi VeloChat.</p>
+
+        <div class="hero-actions">
+            <a href="#download" class="button button-primary">Lihat Download</a>
+            <a href="#tentang" class="button button-secondary">Pelajari Lebih Lanjut</a>
+        </div>
+
+        <div class="release-indicator" id="heroReleaseStatus">
+            <span class="status-dot"></span>
+            <span>Coming Soon</span>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="tentang">
+    <div class="section-heading">
+        <span class="eyebrow">TENTANG APLIKASI</span>
+        <h2>Perkenalkan VeloChat</h2>
+        <p>Mengenal VeloChat dan pengembang di baliknya.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Perkenalkan VeloChat</h3>
+        <p>VeloChat adalah identitas baru yang akan melanjutkan perjalanan LYNCA pada versi berikutnya.</p>
+        <p>Berawal dari LYNCA, proyek aplikasi komunikasi ini terus dikembangkan dengan tujuan menghadirkan pengalaman berkirim pesan yang praktis, nyaman, dan terhubung.</p>
+        <p>Perubahan nama menjadi VeloChat menandai babak baru dalam perjalanan pengembangan aplikasi, sekaligus membawa identitas dan arah pengembangan yang baru.</p>
+
+        <h3>Dari LYNCA menuju VeloChat</h3>
+        <p>LYNCA V6.1 tetap menjadi versi yang menggunakan nama LYNCA. VeloChat bukan penggantian nama untuk versi saat ini, melainkan identitas baru yang dipersiapkan untuk versi selanjutnya.</p>
+
+        <h3>Perjalanan baru</h3>
+        <p>Dengan identitas VeloChat, pengembangan akan dilanjutkan dengan fokus pada:</p>
+        <ul>
+            <li>Pengalaman komunikasi yang lebih baik.</li>
+            <li>Peningkatan stabilitas dan performa.</li>
+            <li>Pengembangan fitur percakapan.</li>
+            <li>Peningkatan keamanan dan privasi.</li>
+            <li>Tampilan aplikasi yang semakin modern.</li>
+        </ul>
+
+        <p><strong>LYNCA adalah awal perjalanan. VeloChat adalah babak berikutnya.</strong></p>
+        <h3>Pengembang</h3>
+        <p>VeloChat dikembangkan oleh <strong>VELTRIX</strong>.</p>
+    </div>
+</section>
+
+<section class="section" id="fitur">
+    <div class="section-heading">
+        <span class="eyebrow">KEMAMPUAN APLIKASI</span>
+        <h2>Fitur APK</h2>
+        <p>Informasi fitur berdasarkan kemampuan yang tersedia pada APK resmi.</p>
+    </div>
+    <div class="feature-list" id="featureList">
+        <div class="content-card"><p>Informasi fitur akan diperbarui.</p></div>
+    </div>
+</section>
+
+<section class="section" id="download">
+    <div class="section-heading">
+        <span class="eyebrow">DISTRIBUSI RESMI</span>
+        <h2>Download VeloChat</h2>
+        <p>Unduh aplikasi melalui sumber resmi VELTRIX.</p>
+    </div>
+
+    <div class="download-card">
+        <div class="download-status" id="downloadStatus">Coming Soon</div>
+        <h3>VeloChat untuk Android</h3>
+        <p id="downloadDescription">APK VeloChat belum tersedia untuk diunduh. Silakan kembali setelah pengumuman rilis resmi.</p>
+
+        <div class="app-information">
+            <div><span>Versi</span><strong id="appVersion">Belum tersedia</strong></div>
+            <div><span>Ukuran APK</span><strong id="appSize">Belum tersedia</strong></div>
+            <div><span>Minimum Android</span><strong id="minimumAndroid">Belum tersedia</strong></div>
+            <div><span>Tanggal rilis</span><strong id="releaseDate">Belum tersedia</strong></div>
+        </div>
+
+        <a href="#" class="button button-primary download-button"
+            id="downloadButton" aria-disabled="true">Download APK</a>
+
+        <div class="checksum">
+            <span>SHA-256</span>
+            <code id="sha256Value">Belum tersedia</code>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="riwayat">
+    <div class="section-heading">
+        <span class="eyebrow">PEMBARUAN</span>
+        <h2>Riwayat Versi</h2>
+        <p>Informasi versi dan perubahan aplikasi.</p>
+    </div>
+    <div class="version-list" id="versionList">
+        <div class="content-card"><h3>Belum Ada Rilis Resmi</h3><p>VeloChat masih dalam tahap persiapan. Informasi versi, tanggal rilis, dan catatan pembaruan akan ditampilkan setelah APK resmi dirilis.</p></div>
+    </div>
+</section>
+
+<section class="section" id="instalasi">
+    <div class="section-heading">
+        <span class="eyebrow">BANTUAN</span>
+        <h2>Panduan Instalasi</h2>
+        <p>Petunjuk pemasangan APK VeloChat di Android.</p>
+    </div>
+
+    <div class="content-card">
+        <h3>Panduan Belum Tersedia</h3>
+        <p>APK VeloChat belum dirilis secara resmi. Panduan instalasi akan dipublikasikan bersamaan dengan ketersediaan APK.</p>
+        <p class="installation-note">Unduh VeloChat hanya melalui sumber resmi VELTRIX.</p>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-brand">VeloChat</div>
+    <p>Dikembangkan oleh VELTRIX.</p>
+    <p class="copyright">&copy; <span id="currentYear">2026</span> VELTRIX. Hak cipta dilindungi.</p>
+</footer>
+
+</body>
+</html>
