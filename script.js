@@ -22,40 +22,67 @@ const VeloChatConfig = {
 
     features: [
         {
-            name: "Chat Pribadi",
-            description: "Berkomunikasi secara pribadi dengan pengguna lain."
+            category: "Akun dan autentikasi",
+            items: [
+                "Nama dan foto profil",
+                "Nomor telepon opsional",
+                "Session persistence",
+                "Pengelolaan profil sendiri dan profil pengguna lain",
+                "Informasi tanggal pembuatan akun"
+            ]
         },
         {
-            name: "Chat Grup",
-            description: "Berkomunikasi bersama beberapa pengguna dalam satu grup."
+            category: "Chat dan komunikasi",
+            items: [
+                "Private Chat",
+                "Group Chat",
+                "Pengiriman pesan teks",
+                "Pengiriman foto pribadi",
+                "Pengiriman foto dan media grup",
+                "Berbagi file dalam grup",
+                "Fitur Save untuk file yang diterima",
+                "Notifikasi pesan",
+                "Status Online",
+                "Failed Message Handling dan Retry"
+            ]
         },
         {
-            name: "Login Nomor HP dengan OTP",
-            description: "Sistem autentikasi menggunakan nomor telepon dan kode OTP."
+            category: "Keamanan",
+            items: [
+                "End-to-End Encryption (E2EE) untuk grup",
+                "Audit keamanan",
+                "Sistem autentikasi Firebase",
+                "Pengamanan data pengguna"
+            ]
         },
         {
-            name: "Profil Pengguna",
-            description: "Mengelola informasi dan identitas profil pengguna."
+            category: "Personalisasi",
+            items: [
+                "Dark Mode dan Light Mode",
+                "Liquid Glass UI",
+                "Background color selection",
+                "Background blur",
+                "Kustomisasi font",
+                "Pengaturan ukuran teks",
+                "Redesign Settings dan Profile"
+            ]
         },
         {
-            name: "Status Online dan Last Seen",
-            description: "Menampilkan status aktivitas dan waktu terakhir pengguna terlihat."
+            category: "Backup dan pemulihan",
+            items: [
+                "Backup data ke ZIP",
+                "Restore data dari ZIP",
+                "Perlindungan backup menggunakan password"
+            ]
         },
         {
-            name: "Pengiriman Pesan dan Media",
-            description: "Mendukung komunikasi melalui pesan dan media."
-        },
-        {
-            name: "Enkripsi End-to-End",
-            description: "Perlindungan komunikasi menggunakan enkripsi end-to-end."
-        },
-        {
-            name: "Pengaturan Privasi",
-            description: "Mengatur preferensi privasi akun pengguna."
-        },
-        {
-            name: "Notifikasi Pesan",
-            description: "Memberikan pemberitahuan ketika ada pesan masuk."
+            category: "Informasi aplikasi",
+            items: [
+                "Splash Screen Animation",
+                "About LYNCA",
+                "Informasi developer VELTRIX",
+                "Kontak developer"
+            ]
         }
     ],
 
@@ -222,15 +249,18 @@ function renderFeatures() {
     }
 
     featureList.innerHTML = VeloChatConfig.features
-        .map(feature => `
-            <article class="content-card">
-                <h3>${escapeHTML(feature.name)}</h3>
-                <p>${escapeHTML(feature.description)}</p>
+        .map(group => `
+            <article class="content-card feature-category">
+                <h3>${escapeHTML(group.category)}</h3>
+                <ul class="feature-items">
+                    ${group.items.map(item =>
+                        `<li>${escapeHTML(item)}</li>`
+                    ).join("")}
+                </ul>
             </article>
         `)
         .join("");
 }
-
 
 /* =====================================
    6. VERSION HISTORY
@@ -294,8 +324,6 @@ function initializeVeloChat() {
     renderFeatures();
     renderVersionHistory();
 
-    aboutReleaseDate.textContent =
-        VeloChatConfig.releaseDate || "Akan diumumkan.";
 }
 
 initializeVeloChat();

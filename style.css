@@ -643,3 +643,24 @@ img {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* FEATURE CATEGORY */
+.feature-category h3 {
+    color: var(--primary);
+    margin-bottom: 14px;
+}
+
+.feature-category .feature-items {
+    padding-left: 22px;
+}
+
+.feature-category .feature-items li {
+    padding: 5px 0;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+.feature-category .feature-items li::marker {
+    color: var(--primary);
+}
